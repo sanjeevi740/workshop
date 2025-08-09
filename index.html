@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab Test Module</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+             background-image:url('image/1.jpg');
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            /* Background image */
+            background: linear-gradient(rgba(239, 235, 242, 0.6), rgba(232, 229, 234, 0.6)),
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(228, 223, 231, 0.85); /* Semi-transparent purple */
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 0.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: rgba(144, 51, 190, 0.85);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        /* Main Content */
+        .content {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+    background: rgb(199, 2, 254); /* Changed from purple to white */
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(228, 223, 231, 0.85);
+    margin-top: -2rem;
+}
+
+        .content h2 {
+            color: #d9d5db;
+            margin-bottom: 1rem;
+        }
+
+        .content p {
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: rgba(240, 236, 243, 0.85);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background-color: #f1f0f3;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #f2edf6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Lab Test Module</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Book Test</a>
+            <a href="#">Test Results</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to the Lab Test Portal</h1>
+        <p>Book your lab tests online and get reports instantly.</p>
+    </section>
+
+    <!-- Main Content -->
+    <section class="content">
+        <h2>About the Lab Test Module</h2>
+        <p>
+            This module allows patients to book medical lab tests, track their appointments,
+            and access reports digitally. Doctors and staff can manage test results efficiently.
+        </p>
+        <a href="#" class="btn">Book a Lab Test</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Lab Test Module | All Rights Reserved
+    </footer>
+
+    <script>
+        // Simple alert on button click
+        document.querySelector('.btn').addEventListener('click', function() {
+            alert('Booking functionality is not implemented yet.');
+        });
+    </script>
+
+</body>
+</html>
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+    background: white; /* Changed from purple to white */
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(228, 223, 231, 0.85);
+    margin-top: -2rem;
+}
